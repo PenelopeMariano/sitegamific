@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vértice | Etapa 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style02.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="shortcut icon" href="./img/faviconVertice.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a href="index.html" class="logo"><img src="./img/logoPasragamificacao.svg" alt="Vértice"></a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#">Quem somos</a>
+        <a href="#">Soluções</a>
+        <a href="#">Transformação</a>
+        <a href="#">Perguntas</a>
+      </nav>
+
+      <a href="#" class="btn btn-small">Fale conosco</a>
+    </header>
+
+    <main class="main">
+      <div class="steps">
+        <span class="steps-label">Etapa 2 de 3</span>
+        <div class="steps-bars" aria-label="Progresso: etapa 2 de 3">
+          <span class="bar active"></span>
+          <span class="bar active"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+
+      <h1 class="title title-narrow">Seguidores ou alinhamento: o que pesa mais?</h1>
+
+      <form class="quiz" id="creator-form">
+        <div class="video-box">
+          <video controls preload="metadata">
+            <source src="./img/Vídeo02.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+          </video>
+        </div>
+
+        <p class="question">Qual creator você acha que faz mais sentido para essa estratégia?</p>
+
+        <div class="creators">
+          <label class="creator">
+            <input type="radio" name="creator" value="creator1">
+            <span class="avatar">C1</span>
+            <span class="creator-name">Creator 01</span>
+            <span class="creator-followers">80 mil seguidores</span>
+            <span class="creator-desc">Público pouco compatível com o objetivo da marca.</span>
+          </label>
+
+          <label class="creator">
+            <input type="radio" name="creator" value="creator2">
+            <span class="avatar">C2</span>
+            <span class="creator-name">Creator 02</span>
+            <span class="creator-followers">10 mil seguidores</span>
+            <span class="creator-desc">Público alinhado à marca e ao objetivo da campanha.</span>
+          </label>
+        </div>
+
+        <div class="feedback-area" id="feedback-area" aria-live="polite">
+          <section class="feedback feedback-warning" id="feedback-creator1" hidden>
+            <h3>Alcance grande nem sempre é o público certo.</h3>
+            <p>Um grande número de seguidores pode ampliar o alcance, mas será que essas pessoas representam o público que sua empresa deseja conquistar? A estratégia começa com a conexão certa.</p>
+          </section>
+
+          <section class="feedback feedback-success" id="feedback-creator2" hidden>
+            <h3>Você escolheu pensando na estratégia.</h3>
+            <p>O número de seguidores não é o único fator determinante. O alinhamento entre creator, público, marca e objetivo pode ser muito mais relevante para uma campanha.</p>
+          </section>
+        </div>
+
+        <div class="actions">
+          <a href="index.html" class="btn btn-outline">Voltar</a>
+          <a href="etapa3.html" class="btn" id="continue-button">Continuar</a>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <a href="index.html" class="logo logo-footer"><img src="./img/logoPasragamificacao.svg" alt="Vértice"></a>
+
+        <div class="footer-col">
+          <h3>Links rápidos</h3>
+          <ul class="quick-links">
+            <li><a href="#">Quem somos</a></li>
+            <li><a href="#">Transformação</a></li>
+            <li><a href="#">Perguntas</a></li>
+            <li><a href="#">Gamificação</a></li>
+            <li><a href="#">Soluções</a></li>
+            <li><a href="#">Influência</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contato</h3>
+          <ul class="contact">
+            <li>São Caetano do Sul - SP</li>
+            <li>vertice.influencia@gmail.com</li>
+            <li>(11) 99999-9999</li>
+          </ul>
+          <div class="social">
+            <a href="https://www.instagram.com/vertice.influencia?cnvx=MXJ0aDYyMnJxMWhkMQ==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><img src="./icons/instagram.svg" alt="Instagram"></a>
+            <a href="http://www.youtube.com/@V%C3%A9rticeInflu%C3%AAncia" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube"><img src="./icons/youtube.svg" alt="YouTube"></a>
+            <a href="https://www.linkedin.com/in/v%C3%A9rtice-influ%C3%AAncia/?trk=public-profile-join-page" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><img src="./icons/linkedin.svg" alt="LinkedIn"></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="copyright">©2026 Vértice Influencia — Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.querySelector('#creator-form');
+    const feedbackCreator1 = document.querySelector('#feedback-creator1');
+    const feedbackCreator2 = document.querySelector('#feedback-creator2');
+
+    form.addEventListener('change', (event) => {
+      if (!event.target.matches('input[name="creator"]')) return;
+
+      feedbackCreator1.hidden = event.target.value !== 'creator1';
+      feedbackCreator2.hidden = event.target.value !== 'creator2';
+    });
+  </script>
+</body>
+</html>

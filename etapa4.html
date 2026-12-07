@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vértice | Etapa 4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style04.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="shortcut icon" href="./img/faviconVertice.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a href="index.html" class="logo"><img src="./img/logoPasragamificacao.svg" alt="Vértice"></a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#">Quem somos</a>
+        <a href="#">Soluções</a>
+        <a href="#">Transformação</a>
+        <a href="#">Perguntas</a>
+      </nav>
+
+      <a href="#" class="btn btn-small">Fale conosco</a>
+    </header>
+
+    <main class="main">
+
+      <form class="contact-form" id="contact-form">
+        <h1 class="form-title">Venha descobrir a solução que Vértice tem para você!</h1>
+        <p class="form-intro">Compartilhe um pouco sobre os objetivos da sua empresa para que a equipe da Vértice entenda seu cenário e identifique oportunidades de influência.</p>
+
+        <div class="form-fields">
+          <div class="field">
+            <label for="objetivo">Qual é o principal objetivo da sua empresa?</label>
+            <textarea id="objetivo" name="objetivo" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="desafio">Qual é o maior desafio que sua empresa enfrenta atualmente?</label>
+            <textarea id="desafio" name="desafio" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="publico">Qual público sua empresa deseja alcançar?</label>
+            <textarea id="publico" name="publico" placeholder="Exemplo: jovens adultos, profissionais, mães, consumidores de tecnologia" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="divulgacao">Existe algum produto, serviço ou campanha que deseja divulgar?</label>
+            <textarea id="divulgacao" name="divulgacao"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="descricao">Conte um pouco mais sobre o desafio da sua marca.</label>
+            <textarea id="descricao" name="descricao" placeholder="O que sua empresa busca, o que já tentou ou o que gostaria de alcançar" required></textarea>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="nome">Nome Completo</label>
+              <input type="text" id="nome" name="nome" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail Corporativo</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="empresa" autocomplete="organization" required>
+          </div>
+        </div>
+
+        <section class="submit-card">
+          <h2>Vamos criar a sua próxima campanha juntos?</h2>
+          <p>Envie as informações da sua marca e receba uma análise personalizada em menos de 2 dias, pensada de acordo com seus objetivos e desafios.</p>
+          <button type="submit" class="btn">Enviar Para a Vértice</button>
+        </section>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <a href="index.html" class="logo logo-footer"><img src="./img/logoPasragamificacao.svg" alt="Vértice"></a>
+
+        <div class="footer-col">
+          <h3>Links rápidos</h3>
+          <ul class="quick-links">
+            <li><a href="#">Quem somos</a></li>
+            <li><a href="#">Transformação</a></li>
+            <li><a href="#">Perguntas</a></li>
+            <li><a href="#">Gamificação</a></li>
+            <li><a href="#">Soluções</a></li>
+            <li><a href="#">Influência</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contato</h3>
+          <ul class="contact">
+            <li>São Caetano do Sul - SP</li>
+            <li>vertice.influencia@gmail.com</li>
+            <li>(11) 99999-9999</li>
+          </ul>
+          <div class="social">
+            <a href="https://www.instagram.com/vertice.influencia?cnvx=MXJ0aDYyMnJxMWhkMQ==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><img src="./icons/instagram.svg" alt="Instagram"></a>
+            <a href="http://www.youtube.com/@V%C3%A9rticeInflu%C3%AAncia" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube"><img src="./icons/youtube.svg" alt="YouTube"></a>
+            <a href="https://www.linkedin.com/in/v%C3%A9rtice-influ%C3%AAncia/?trk=public-profile-join-page" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><img src="./icons/linkedin.svg" alt="LinkedIn"></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="copyright">©2026 Vértice Influencia — Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelector('#contact-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      window.location.href = 'etapa5.html';
+    });
+  </script>
+</body>
+</html>

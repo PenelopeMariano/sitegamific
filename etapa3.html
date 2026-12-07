@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vértice | Etapa 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style03.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="shortcut icon" href="./img/faviconVertice.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a href="index.html" class="logo"><img src="./img/logoPasragamificacao.svg" alt="Vértice"></a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#">Quem somos</a>
+        <a href="#">Soluções</a>
+        <a href="#">Transformação</a>
+        <a href="#">Perguntas</a>
+      </nav>
+
+      <a href="#" class="btn btn-small">Fale conosco</a>
+    </header>
+
+    <main class="main">
+      <div class="steps">
+        <span class="steps-label">Etapa 3 de 3</span>
+        <div class="steps-bars" aria-label="Progresso: etapa 3 de 3">
+          <span class="bar active"></span>
+          <span class="bar active"></span>
+          <span class="bar active"></span>
+        </div>
+      </div>
+
+      <h1 class="title title-narrow">Screening reputacional e estratégico</h1>
+
+      <div class="video-box">
+        <video controls preload="metadata">
+          <source src="./img/Video03.mp4" type="video/mp4">
+          Seu navegador não suporta vídeos HTML5.
+        </video>
+      </div>
+
+      <form class="quiz" id="criteria-form">
+        <h2 class="question">O que sua empresa está querendo alcançar?</h2>
+        <p class="hint">Selecione quantos critérios considerar importantes.</p>
+
+        <div class="criteria" role="group" aria-label="Critérios para escolher um creator">
+          <label class="criterion">
+            <input type="checkbox" name="criterios" value="reputacao-posicionamento">
+            <span class="checkbox" aria-hidden="true"></span>
+            <span>Reputação e posicionamento</span>
+          </label>
+
+          <label class="criterion">
+            <input type="checkbox" name="criterios" value="compatibilidade-valores">
+            <span class="checkbox" aria-hidden="true"></span>
+            <span>Compatibilidade com os valores da marca</span>
+          </label>
+
+          <label class="criterion">
+            <input type="checkbox" name="criterios" value="perfil-comportamento">
+            <span class="checkbox" aria-hidden="true"></span>
+            <span>Perfil e comportamento do público</span>
+          </label>
+
+          <label class="criterion">
+            <input type="checkbox" name="criterios" value="engajamento-qualidade">
+            <span class="checkbox" aria-hidden="true"></span>
+            <span>Engajamento e qualidade das interações</span>
+          </label>
+
+          <label class="criterion">
+            <input type="checkbox" name="criterios" value="historico-parcerias">
+            <span class="checkbox" aria-hidden="true"></span>
+            <span>Histórico de conteúdos e parcerias</span>
+          </label>
+        </div>
+
+        <div class="actions">
+          <a href="etapa2.html" class="btn btn-outline">Voltar</a>
+          <button type="submit" class="btn" id="continue-button">Continuar</button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <a href="index.html" class="logo logo-footer"><img src="./img/logoPasragamificacao.svg" alt="Vértice"></a>
+
+        <div class="footer-col">
+          <h3>Links rápidos</h3>
+          <ul class="quick-links">
+            <li><a href="#">Quem somos</a></li>
+            <li><a href="#">Transformação</a></li>
+            <li><a href="#">Perguntas</a></li>
+            <li><a href="#">Gamificação</a></li>
+            <li><a href="#">Soluções</a></li>
+            <li><a href="#">Influência</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contato</h3>
+          <ul class="contact">
+            <li>São Caetano do Sul - SP</li>
+            <li>vertice.influencia@gmail.com</li>
+            <li>(11) 99999-9999</li>
+          </ul>
+          <div class="social">
+            <a href="https://www.instagram.com/vertice.influencia?cnvx=MXJ0aDYyMnJxMWhkMQ==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><img src="./icons/instagram.svg" alt="Instagram"></a>
+            <a href="http://www.youtube.com/@V%C3%A9rticeInflu%C3%AAncia" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube"><img src="./icons/youtube.svg" alt="YouTube"></a>
+            <a href="https://www.linkedin.com/in/v%C3%A9rtice-influ%C3%AAncia/?trk=public-profile-join-page" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><img src="./icons/linkedin.svg" alt="LinkedIn"></a>
+          </div>
+        </div>
+      </div>
+
+      <p class="copyright">©2026 Vértice Influencia — Todos os direitos reservados.</p>
+    </footer>
+  </div>
+
+  <script>
+    const criteriaForm = document.querySelector('#criteria-form');
+
+    criteriaForm.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      const selected = [...criteriaForm.querySelectorAll('input[name="criterios"]:checked')]
+        .map((input) => input.value);
+
+      sessionStorage.setItem('creatorCriteria', JSON.stringify(selected));
+      window.location.href = 'etapa4.html';
+    });
+  </script>
+</body>
+</html>
